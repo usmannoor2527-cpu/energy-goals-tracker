@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projekt Lichtsteuerung – Licht nur dort, wo gearbeitet wird</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050D19}
+a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
+.nl{color:#AEBBCC;font-size:14px;padding:10px 2px}
+.eb{font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.co{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:0;transform:translate(-4px,-100%)}
+.fade{-webkit-mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 65%,transparent 100%);mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 65%,transparent 100%)}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #fff; background: #050D19; overflow: hidden">
+
+  <!-- HERO -->
+  <section style="background: #050D19">
+    <nav style="max-width: 1320px; margin: 0 auto; padding: 26px 40px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; border-bottom: 1px solid rgba(255,255,255,.09)">
+      <span style="margin-right: auto; width: 140px; height: 32px"></span>
+      <a class="nl" href="index.html">Ziel</a>
+      <a class="nl" href="projekte.html" style="color: #fff">Projekte</a>
+      <a class="nl" href="index.html#seu">SEUs</a>
+      <a class="nl" href="index.html#updates">Updates</a>
+    </nav>
+
+    <div style="max-width: 1320px; margin: 0 auto; padding: 32px 40px 48px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <a href="projekte.html" style="font-size: 13px; color: #8696AB">← Projekte / Lichtsteuerung</a>
+        <div class="eb" style="color: #8696AB">SEU Beleuchtung · Strom · Hallen 1, 10, 12, 13 und Parkplatz</div>
+        <h1 style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 300; letter-spacing: -.02em">Licht nur dort, wo gearbeitet wird</h1>
+        <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #AEBBCC; max-width: 440px">Präsenzmelder und Tageslichtsensoren dimmen die LED-Hallenleuchten, sobald niemand in der Gasse ist oder genug Licht durch die Oberlichter kommt.</p>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 440px; border-top: 1px solid rgba(255,255,255,.1)">
+          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Phase</div><div style="font-size: 19px; margin-top: 4px">Abgeschlossen (5/5)</div></div>
+          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Fällig</div><div style="font-size: 19px; margin-top: 4px">abgeschlossen</div></div>
+          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Verantwortlich</div><div style="font-size: 19px; margin-top: 4px">Ha</div></div>
+          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Status</div><div style="font-size: 19px; margin-top: 4px; color: #8EE3B0">Abgeschlossen</div></div>
+        </div>
+      </div>
+
+      <div style="flex: 1.5 1 620px; min-width: 0">
+        <div style="position: relative; width: 100%; aspect-ratio: 3 / 2">
+          <img src="assets/img/hall-lighting.jpg" alt="Gerenderte Lagerhalle mit LED-Hallenleuchten: vorne an, hinten gedimmt" style="width: 100%; height: 100%; display: block; object-fit: cover; border-radius: 4px">
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; justify-content: center"><span style="font-size: 12px; color: #AEBBCC; border: 1px solid rgba(255,255,255,.14); padding: 6px 12px; border-radius: 2px">312 LED-Leuchten</span><span style="font-size: 12px; color: #AEBBCC; border: 1px solid rgba(255,255,255,.14); padding: 6px 12px; border-radius: 2px">86 Präsenzmelder</span><span style="font-size: 12px; color: #AEBBCC; border: 1px solid rgba(255,255,255,.14); padding: 6px 12px; border-radius: 2px">Dimmung 10–100 %</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section style="background: #F3F5F8; color: #0B1626">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 88px 40px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 64px">
+      <div style="flex: 1 1 360px; min-width: 0">
+        <div class="eb" style="color: #5A6B80">Ausgangslage</div>
+        <h2 style="margin: 14px 0 18px; font-size: 38px; font-weight: 300; line-height: 1.15; letter-spacing: -.015em">Die Leuchten sind schon LED. Jetzt schalten sie auch mit.</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #3B4B60">Die Hallen wurden 2023 auf LED umgerüstet, die Leuchten liefen aber weiter von Schichtbeginn bis Schichtende auf 100 %. Viele Gassen sind nur kurz belegt, und tagsüber kommt viel Licht durch die Oberlichter.</p>
+      </div>
+      <div style="flex: 1 1 460px; min-width: 0; border-top: 1px solid #D5DCE5">
+        <div style="display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #D5DCE5"><span style="font-size: 13px; color: #6D7D93; width: 28px; flex: none">01</span><div><div style="font-size: 17px; font-weight: 500">Problem</div><div style="font-size: 15px; line-height: 1.6; color: #3B4B60; margin-top: 4px">LED-Licht auf 100 %, auch in leeren Gassen und bei Tageslicht.</div></div></div>
+        <div style="display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #D5DCE5"><span style="font-size: 13px; color: #6D7D93; width: 28px; flex: none">02</span><div><div style="font-size: 17px; font-weight: 500">Maßnahme</div><div style="font-size: 15px; line-height: 1.6; color: #3B4B60; margin-top: 4px">Präsenz- und tageslichtabhängige Steuerung in vier Hallen und auf dem Parkplatz.</div></div></div>
+        <div style="display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #D5DCE5"><span style="font-size: 13px; color: #6D7D93; width: 28px; flex: none">03</span><div><div style="font-size: 17px; font-weight: 500">Nachweis</div><div style="font-size: 15px; line-height: 1.6; color: #3B4B60; margin-top: 4px">Unterzähler je Lichtkreis, Vergleich mit dem Vorjahr.</div></div></div>
+      </div>
+    </div>
+
+    <!-- 24h profile -->
+    <div style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+      <div style="background: #fff; border: 1px solid #DCE2EA; padding: 32px">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+          <div style="font-size: 20px; font-weight: 500">Stromverbrauch Beleuchtung je Monat</div>
+          <div style="display: flex; gap: 20px; font-size: 13px; color: #3B4B60">
+            <span style="display: flex; align-items: center; gap: 8px"><span style="width: 16px; height: 10px; background: #C9D1DC"></span>vorher</span>
+            <span style="display: flex; align-items: center; gap: 8px"><span style="width: 16px; height: 2px; background: #1F9D55"></span>nachher (gemessen)</span>
+          </div>
+        </div>
+        <svg viewBox="0 0 1000 300" style="width: 100%; height: auto; margin-top: 16px" role="img" aria-label="Stromverbrauch Beleuchtung je Monat: vorher und nachher"><line x1="40" y1="150" x2="980" y2="150" stroke="#E3E8EF"/><text x="4" y="154" font-family="Inter" font-size="12" fill="#6D7D93">7</text><line x1="40" y1="40" x2="980" y2="40" stroke="#E3E8EF"/><text x="4" y="44" font-family="Inter" font-size="12" fill="#6D7D93">14</text><line x1="40" y1="260" x2="980" y2="260" stroke="#C9D1DC"/><rect x="100.7" y="68.7" width="34.0" height="191.3" fill="#C9D1DC"/><rect x="138.7" y="127.1" width="34.0" height="132.9" fill="#1F9D55"/><text x="136.7" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Jan</text><rect x="254.0" y="88.2" width="34.0" height="171.8" fill="#C9D1DC"/><rect x="292.0" y="146.5" width="34.0" height="113.5" fill="#1F9D55"/><text x="290.0" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Mär</text><rect x="407.3" y="107.6" width="34.0" height="152.4" fill="#C9D1DC"/><rect x="445.3" y="164.3" width="34.0" height="95.7" fill="#1F9D55"/><text x="443.3" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Mai</text><rect x="560.7" y="115.7" width="34.0" height="144.3" fill="#C9D1DC"/><rect x="598.7" y="170.8" width="34.0" height="89.2" fill="#1F9D55"/><text x="596.7" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Jul</text><rect x="714.0" y="101.1" width="34.0" height="158.9" fill="#C9D1DC"/><rect x="752.0" y="156.2" width="34.0" height="103.8" fill="#1F9D55"/><text x="750.0" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Sep</text><rect x="867.3" y="73.6" width="34.0" height="186.4" fill="#C9D1DC"/><rect x="905.3" y="130.3" width="34.0" height="129.7" fill="#1F9D55"/><text x="903.3" y="282" text-anchor="middle" font-family="Inter" font-size="12" fill="#6D7D93">Nov</text><text x="4" y="14" font-family="Inter" font-size="12" fill="#6D7D93">MWh</text></svg>
+      </div>
+    </div>
+
+    <!-- POTENTIAL -->
+    <div style="max-width: 1320px; margin: 0 auto; padding: 88px 40px 104px; box-sizing: border-box">
+      <div class="eb" style="color: #5A6B80">Potenzial</div>
+      <h2 style="margin: 14px 0 0; font-size: 40px; font-weight: 300; letter-spacing: -.015em">Was das Projekt jedes Jahr bringt</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 36px">
+        <div style="flex: 1.3 1 420px; min-width: 0; background: #fff; border: 1px solid #DCE2EA; display: flex; flex-wrap: wrap; align-items: center">
+          <img src="assets/img/coins.jpg" alt="Gerenderte Goldmünzen-Stapel" style="flex: 1 1 260px; min-width: 0; width: 100%; max-width: 380px; height: auto; display: block">
+          <div style="flex: 1 1 200px; padding: 28px">
+            <div style="font-size: 13px; color: #6D7D93">Kosteneinsparung</div>
+            <div style="font-size: 52px; font-weight: 300; letter-spacing: -.02em; margin-top: 6px">8.850 €</div>
+            <div style="font-size: 14px; color: #3B4B60">pro Jahr · bei 22,4 ct/kWh</div>
+            <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid #E3E8EF; font-size: 14px; color: #3B4B60; line-height: 1.6">Invest 26.000 €<br>Amortisation nach <b style="color: #0B1626">2,9 Jahren</b></div>
+          </div>
+        </div>
+        <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+          <div style="background: #fff; border: 1px solid #DCE2EA; padding: 28px; flex: 1">
+            <div style="font-size: 13px; color: #6D7D93">Energie</div>
+            <div style="font-size: 52px; font-weight: 300; letter-spacing: -.02em; margin-top: 6px">40 MWh</div>
+            <div style="font-size: 14px; color: #3B4B60">pro Jahr · 31 MWh davon bereits gemessen</div>
+            <div style="margin-top: 18px; height: 6px; background: #E3E8EF"><div style="width: 13%; height: 100%; background: #1F9D55"></div></div>
+            <div style="font-size: 12px; color: #6D7D93; margin-top: 6px">13 % des SEU-Potenzials Beleuchtung (300 MWh/a)</div>
+          </div>
+          <div style="background: #fff; border: 1px solid #DCE2EA; padding: 28px; flex: 1">
+            <div style="font-size: 13px; color: #6D7D93">CO₂</div>
+            <div style="font-size: 52px; font-weight: 300; letter-spacing: -.02em; margin-top: 6px">15 t</div>
+            <div style="font-size: 14px; color: #3B4B60">pro Jahr · ≈ 1.200 Bäume</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section style="background: #050D19">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 96px 40px 104px; box-sizing: border-box">
+      <div class="eb" style="color: #8696AB">Fortschritt</div>
+      <h2 style="margin: 14px 0 0; font-size: 40px; font-weight: 300; letter-spacing: -.015em">Stand des Projekts</h2>
+      <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-top: 44px">
+        <div><div style="height: 4px; background: #35C970"></div><div style="font-size: 14px; margin-top: 12px; color: #AEBBCC">Machbarkeit</div><div style="font-size: 12px; color: #6D7D93; margin-top: 2px">Feb 2025</div></div>
+        <div><div style="height: 4px; background: #35C970"></div><div style="font-size: 14px; margin-top: 12px; color: #AEBBCC">Planung</div><div style="font-size: 12px; color: #6D7D93; margin-top: 2px">Apr 2025</div></div>
+        <div><div style="height: 4px; background: #35C970"></div><div style="font-size: 14px; margin-top: 12px; color: #AEBBCC">Umsetzung</div><div style="font-size: 12px; color: #6D7D93; margin-top: 2px">Sep 2025</div></div>
+        <div><div style="height: 4px; background: #35C970"></div><div style="font-size: 14px; margin-top: 12px; color: #AEBBCC">Wirksamkeit</div><div style="font-size: 12px; color: #6D7D93; margin-top: 2px">Okt 2025 – Sep 2026</div></div>
+        <div><div style="height: 4px; background: #35C970"></div><div style="font-size: 14px; margin-top: 12px; color: #AEBBCC">Abgeschlossen</div><div style="font-size: 12px; color: #6D7D93; margin-top: 2px">Okt 2026</div></div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 48px; margin-top: 64px">
+        <div style="flex: 1 1 260px; min-width: 0">
+          <div style="font-size: 12px; color: #8696AB">Abgeschlossen am</div>
+          <div style="font-size: 72px; font-weight: 300; letter-spacing: -.02em; margin-top: 8px; line-height: 1">14.10.</div>
+          <div style="font-size: 16px; color: #AEBBCC; margin-top: 10px">Wirksamkeit nachgewiesen und an das Energiemanagement übergeben</div>
+          <div style="font-size: 14px; color: #8EE3B0; margin-top: 12px">31 MWh bereits eingespart</div>
+        </div>
+        <div style="flex: 2 1 460px; min-width: 0; border-top: 1px solid rgba(255,255,255,.1)">
+          <div style="display: flex; gap: 28px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><span style="font-size: 13px; color: #8696AB; width: 92px; flex: none">14.10.2026</span><span style="font-size: 16px; line-height: 1.55">Projekt abgeschlossen. Einsparung über 12 Monate gemessen: 31 MWh.</span></div>
+          <div style="display: flex; gap: 28px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><span style="font-size: 13px; color: #8696AB; width: 92px; flex: none">02.06.2026</span><span style="font-size: 16px; line-height: 1.55; color: #AEBBCC">Parkplatzbeleuchtung nachgerüstet.</span></div>
+          <div style="display: flex; gap: 28px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><span style="font-size: 13px; color: #8696AB; width: 92px; flex: none">29.09.2025</span><span style="font-size: 16px; line-height: 1.55; color: #AEBBCC">Steuerung in allen vier Hallen in Betrieb.</span></div>
+          <a href="#" style="display: inline-block; margin-top: 20px; border: 1px solid rgba(255,255,255,.3); border-radius: 2px; padding: 12px 20px; font-size: 14px">Update erfassen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
