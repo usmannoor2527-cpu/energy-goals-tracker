@@ -16,6 +16,8 @@ a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
 .tk{container-type:inline-size}
 @container (max-width: 540px){.ann{gap:6px!important}.ann>span:first-child{width:14px!important}.ann>span:last-child>span:first-child{font-size:16px!important}.ann>span:last-child>span:last-child{font-size:10px!important}}
 .fade{-webkit-mask-image:radial-gradient(ellipse 62% 60% at 50% 52%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 62% 60% at 50% 52%,#000 62%,transparent 100%)}
+.tl{position:absolute;transform:translate(-50%,calc(-100% - 14px));text-align:center;white-space:nowrap}
+@media (max-width:640px){.tl div:first-child{font-size:12px!important}.tl div:last-child{font-size:10px!important}}
 </style>
 </head>
 <body>
@@ -91,69 +93,50 @@ a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
         <div>
           <div class="eb" style="color: #8696AB">Wesentliche Energieeinsätze</div>
-          <h2 style="margin: 14px 0 0; font-size: 44px; font-weight: 300; letter-spacing: -.015em">Sechs SEUs, sechs Säulen.</h2>
+          <h2 style="margin: 14px 0 0; font-size: 44px; font-weight: 300; letter-spacing: -.015em">Vier SEUs und Sonstiges.</h2>
         </div>
-        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.65; color: #AEBBCC">Die Höhe jeder Säule entspricht dem Einsparpotenzial des Bereichs, die Füllung dem Fortschritt.</p>
+        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.65; color: #AEBBCC">PVD, PVO, PPI und Infrastruktur, dazu alles ohne SEU. Die Höhe jeder Säule zeigt die Zahl der aktiven Projekte, die grüne Füllung den mittleren Fortschritt über die fünf Phasen.</p>
       </div>
       <div style="position: relative; margin-top: 40px; padding-top: 40px">
-        <div style="position: relative; width: 100%; aspect-ratio: 1600 / 860">
-          <img class="fade" src="assets/img/seu-columns.jpg" alt="Gerenderte Glassäulen der sechs SEUs mit grünem und blauem Füllstand" style="width: 100%; height: 100%; display: block">
-                      <div style="position: absolute; left: 14.41%; top: 36.32%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Druckluft</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">5 Projekte · 38 %</div>
-            </div>
-            <div style="position: absolute; left: 27.44%; top: 29.59%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Prüfstände</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">9 Projekte · 37 %</div>
-            </div>
-            <div style="position: absolute; left: 41.26%; top: 27.56%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Lüftung &amp; Klima</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">7 Projekte · 59 %</div>
-            </div>
-            <div style="position: absolute; left: 55.81%; top: 8.87%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Wärme &amp; BHKW</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">6 Projekte · 53 %</div>
-            </div>
-            <div style="position: absolute; left: 70.41%; top: 41.77%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Waschanlagen</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">8 Projekte · 49 %</div>
-            </div>
-            <div style="position: absolute; left: 85.55%; top: 49.53%; transform: translate(-50%, calc(-100% - 14px)); text-align: center; white-space: nowrap">
-              <div style="font-size: 15px; font-weight: 500">Beleuchtung</div>
-              <div style="font-size: 12px; color: #8696AB; margin-top: 2px">6 Projekte · 20 %</div>
-            </div>
+        <div class="tk2" style="position: relative; width: 100%; aspect-ratio: 1600 / 860">
+          <img class="fade" src="assets/img/seu-columns.jpg" alt="Gerenderte Glassäulen für PVD, PVO, PPI, Infrastruktur und Sonstiges mit grüner Füllung" style="width: 100%; height: 100%; display: block">
+          <div class="tl" style="left: 16.64%; top: 47.23%"><div style="font-size: 15px; font-weight: 500">PVD</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">2 Projekte · 25 %</div></div>
+          <div class="tl" style="left: 32.58%; top: 52.47%"><div style="font-size: 15px; font-weight: 500">PVO</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">1 Projekte · 50 %</div></div>
+          <div class="tl" style="left: 48.95%; top: 45.33%"><div style="font-size: 15px; font-weight: 500">PPI</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">3 Projekte · 33 %</div></div>
+          <div class="tl" style="left: 66.77%; top: 10.63%"><div style="font-size: 15px; font-weight: 500">Infrastruktur</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">11 Projekte · 50 %</div></div>
+          <div class="tl" style="left: 83.94%; top: 47.67%"><div style="font-size: 15px; font-weight: 500">Sonstiges</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">3 Projekte · 25 %</div></div>
         </div>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); border-top: 1px solid rgba(255,255,255,.1); margin-top: 8px">
-                  <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); border-top: 1px solid rgba(255,255,255,.1); margin-top: 8px">
+          <a href="projekte.html#pvd" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
             <span style="font-size: 12px; color: #6D7D93">01</span>
-            <span style="font-size: 16px">Druckluft</span>
-            <span style="font-size: 13px; color: #8696AB">5 Projekte · 410 MWh/a Potenzial</span>
+            <span style="font-size: 16px">PVD</span>
+            <span style="font-size: 13px; color: #8696AB">Waschanlagen und Fertigung</span>
+            <span style="font-size: 13px; color: #fff">2 Projekte · 26 MWh/a →</span>
           </a>
-          <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
+          <a href="projekte.html#pvo" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
             <span style="font-size: 12px; color: #6D7D93">02</span>
-            <span style="font-size: 16px">Prüfstände &amp; Antriebe</span>
-            <span style="font-size: 13px; color: #8696AB">9 Projekte · 520 MWh/a Potenzial</span>
+            <span style="font-size: 16px">PVO</span>
+            <span style="font-size: 13px; color: #8696AB">Finish-Zellen und Montage</span>
+            <span style="font-size: 13px; color: #fff">1 Projekte · 204 MWh/a →</span>
           </a>
-          <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
+          <a href="projekte.html#ppi" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
             <span style="font-size: 12px; color: #6D7D93">03</span>
-            <span style="font-size: 16px">Lüftung &amp; Klima</span>
-            <span style="font-size: 13px; color: #8696AB">7 Projekte · 560 MWh/a Potenzial</span>
+            <span style="font-size: 16px">PPI</span>
+            <span style="font-size: 13px; color: #8696AB">Prüfstände, Pumpen und Teilewäsche</span>
+            <span style="font-size: 13px; color: #fff">3 Projekte · 68 MWh/a →</span>
           </a>
-          <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
+          <a href="projekte.html#inf" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
             <span style="font-size: 12px; color: #6D7D93">04</span>
-            <span style="font-size: 16px">Wärme &amp; BHKW</span>
-            <span style="font-size: 13px; color: #8696AB">6 Projekte · 820 MWh/a Potenzial</span>
+            <span style="font-size: 16px">Infrastruktur</span>
+            <span style="font-size: 13px; color: #8696AB">Gas, Lüftung, Druckluft, Wärme, Licht und Messung</span>
+            <span style="font-size: 13px; color: #fff">11 Projekte · 563 MWh/a →</span>
           </a>
-          <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
+          <a href="projekte.html#son" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
             <span style="font-size: 12px; color: #6D7D93">05</span>
-            <span style="font-size: 16px">Waschanlagen</span>
-            <span style="font-size: 13px; color: #8696AB">8 Projekte · 390 MWh/a Potenzial</span>
-          </a>
-          <a href="projekte.html" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">06</span>
-            <span style="font-size: 16px">Beleuchtung</span>
-            <span style="font-size: 13px; color: #8696AB">6 Projekte · 300 MWh/a Potenzial</span>
+            <span style="font-size: 16px">Sonstiges</span>
+            <span style="font-size: 13px; color: #8696AB">Abfall und alles ohne SEU</span>
+            <span style="font-size: 13px; color: #fff">3 Projekte · 0 MWh/a →</span>
           </a>
       </div>
     </div>
@@ -195,23 +178,41 @@ a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
         <a href="projekte.html" style="border: 1px solid rgba(255,255,255,.3); border-radius: 2px; padding: 13px 22px; font-size: 14px">Alle Projekte</a>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; margin-top: 40px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.1)">
-        <a href="druckluft.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
-          <span style="display: flex; justify-content: space-between; font-size: 13px; color: #8696AB"><span>09.12.2026 · Druckluft</span><span style="color: #8EE3B0">Im Plan</span></span>
-          <span style="font-size: 22px; font-weight: 400">Druckluft-Grundlast halbieren</span>
-          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Einbindung in die Zentralsteuerung abgeschlossen. Testlauf am Wochenende.</span>
-          <span style="margin-top: auto; font-size: 14px; color: #fff">170 MWh/a · 38.080 €/a →</span>
+        <a href="projekt-emulsion.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>19.10.2026 · Sonstiges</span><span style="color: #F2B66D">Überfällig</span></span>
+          <span style="font-size: 22px; font-weight: 400">Entsorgungsmengen Emulsion</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Test diese woche. 06.05.Emulsionsseparator in Betrieb. Umhausung, Wartungspläne und Einletgenehmigung noch offen</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
         </a>
-        <a href="projekte.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
-          <span style="display: flex; justify-content: space-between; font-size: 13px; color: #8696AB"><span>02.12.2026 · Lüftung</span><span style="color: #8EE3B0">Im Plan</span></span>
+        <a href="projekt-lichtsteuerung.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>14.09.2026 · Infrastruktur</span><span style="color: #F2B66D">Überfällig</span></span>
+          <span style="font-size: 22px; font-weight: 400">Lichtsteuerung inaktiv</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Es muss noch in Park Platz umgesetzt werden</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
+        </a>
+        <a href="projekt-abwaerme-ermittlung.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>14.09.2026 · Infrastruktur</span><span style="color: #F2B66D">Überfällig</span></span>
+          <span style="font-size: 22px; font-weight: 400">Abwärme Ermittlung</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">braucht optioncard</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
+        </a>
+        <a href="projekt-winterlueftung.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>22.07.2026 · Infrastruktur</span><span style="color: #F2B66D">Überfällig</span></span>
           <span style="font-size: 22px; font-weight: 400">Winterlüftung</span>
-          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Erste vier Wochen Heizperiode: 18 % weniger Gas in Halle 12.</span>
-          <span style="margin-top: auto; font-size: 14px; color: #fff">203 MWh/a · 15.030 €/a →</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Umsetzung für den Beginn der Heizperiode vorgesehen. Übertragung der Optimierung auf insgesamt drei Geräte</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
         </a>
-        <a href="projekte.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
-          <span style="display: flex; justify-content: space-between; font-size: 13px; color: #8696AB"><span>14.10.2026 · Prüfstände</span><span style="color: #F2B66D">Überfällig</span></span>
-          <span style="font-size: 22px; font-weight: 400">Standby Prüfstand P50</span>
-          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">SPS-Programmierung verzögert sich, Lieferant ist angefragt.</span>
-          <span style="margin-top: auto; font-size: 14px; color: #F2B66D">fällig seit 03.12.2026</span>
+        <a href="projekt-bhkw-vorlauftemperatur.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>22.07.2026 · Infrastruktur</span><span style="color: #F2B66D">Überfällig</span></span>
+          <span style="font-size: 22px; font-weight: 400">BHKW-Vorlauftemperatur optimieren</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Testfahrt mit einer Reduzierung von 75/68 °C auf 70/63 °C und anschließend gegebenenfalls auf 65/58 °C vorbereiten</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
+        </a>
+        <a href="projekt-lueftung-fu.html" style="display: flex; flex-direction: column; gap: 14px; padding: 30px; background: #050D19">
+          <span style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: #8696AB"><span>22.07.2026 · Infrastruktur</span><span style="color: #F2D46D">Nächster Monat</span></span>
+          <span style="font-size: 22px; font-weight: 400">Lüftungsoptimierung FU</span>
+          <span style="font-size: 15px; line-height: 1.6; color: #AEBBCC">Sommerreduzierung von ca. 14 kW und Reduzierung in den übrigen Monaten von ca. 21 kW umgesetzt. Hallentemperaturen und Anlagenwerte werden kontinuierlich überwacht</span>
+          <span style="margin-top: auto; font-size: 14px; color: #fff">Projektseite →</span>
         </a>
       </div>
     </div>

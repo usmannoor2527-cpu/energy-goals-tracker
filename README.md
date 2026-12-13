@@ -4,20 +4,16 @@ A standalone website that shows the 3 GWh energy-saving goal, the status of the
 savings projects, and an update page for each project. It is **separate from the
 Building-Energy-System software** and shares no code or data with it.
 
-All numbers, names and updates are **fictional** sample data.
+Project data comes from the action plan (Aktionsplan Energie und Umwelt). The goal
+tank on the start page (1,0 / 1,4 / 3,0 GWh) still uses sample numbers.
 
 ## Pages
 
 | File | Page |
 |---|---|
-| `index.html` | Start page: 3 GWh goal (tank), savings, SEUs, updates |
-| `projekte.html` | Project gallery |
-| `druckluft.html` | Project: compressed air base load |
-| `winterlueftung.html` | Project: winter ventilation |
-| `waermerueckgewinnung.html` | Project: compressor heat recovery |
-| `standby-p50.html` | Project: test bench P50 standby |
-| `lichtsteuerung.html` | Project: lighting control |
-| `waschtemperatur.html` | Project: washing temperature Piller 3 |
+| `index.html` | Start page: 3 GWh goal (tank), SEUs (PVD, PVO, PPI, Infrastruktur, Sonstiges), latest updates |
+| `projekte.html` | The 20 active projects by SEU, plus the archive of all other measures |
+| `projekt-*.html` | One page per active project: render, facts, potential, phase, history |
 
 Images are 3D renders in `assets/img/`.
 
