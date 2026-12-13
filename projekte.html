@@ -3,22 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projekte</title>
+<title>Offene Projekte nach SEU</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#F3F5F8}
 a{color:inherit;text-decoration:none}
+html{scroll-behavior:smooth}
 .nl{color:#AEBBCC;font-size:14px;padding:10px 2px}
 .eb{font-size:12px;letter-spacing:.16em;text-transform:uppercase}
-.pc{display:flex;flex-direction:column;background:#fff;border:1px solid #DCE2EA;color:#0B1626}
-.pc:hover{border-color:#9AA8BA}
-.pc img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;background:#050D19}
 .chip{border:1px solid rgba(255,255,255,.3);border-radius:2px;padding:10px 16px;font-size:13px;color:#fff}
+.chip:hover{background:rgba(255,255,255,.08)}
+.tw{overflow-x:auto;background:#fff;border:1px solid #DCE2EA;border-top:none}
+table{width:100%;border-collapse:collapse;min-width:820px}
+th{text-align:left;font-size:12px;font-weight:500;color:#5A6B80;padding:12px 16px;border-bottom:1px solid #DCE2EA;background:#F8F9FB}
+td{padding:14px 16px;border-bottom:1px solid #EEF1F5;font-size:14px;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; background: #F3F5F8; color: #0B1626">
+<div style="font-family: Inter, system-ui, sans-serif; background: #F3F5F8; color: #0B1626; padding-bottom: 96px">
 
   <section style="background: #050D19; color: #fff">
     <nav style="max-width: 1320px; margin: 0 auto; padding: 26px 40px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; border-bottom: 1px solid rgba(255,255,255,.09)">
@@ -28,123 +33,597 @@ a{color:inherit;text-decoration:none}
       <a class="nl" href="index.html#seu">SEUs</a>
       <a class="nl" href="index.html#updates">Updates</a>
     </nav>
-    <div style="max-width: 1320px; margin: 0 auto; padding: 56px 40px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 56px 40px 48px; box-sizing: border-box">
+      <div class="eb" style="color: #8696AB">57 offene Projekte · 4 SEUs + Sonstiges</div>
+      <h1 style="margin: 14px 0 0; font-size: 52px; font-weight: 300; letter-spacing: -.02em; line-height: 1.08">Was noch umgesetzt werden muss</h1>
+      <p style="margin: 16px 0 0; font-size: 16px; color: #AEBBCC; max-width: 640px; line-height: 1.6">Alle Maßnahmen aus dem Aktionsplan, die noch nicht erledigt sind, sortiert nach SEU. Zusammen 5.271 MWh und 336.454 € Potenzial pro Jahr, davon 23 überfällig.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px">
+        <a class="chip" href="#pvd">PVD (6)</a>
+        <a class="chip" href="#pvo">PVO (6)</a>
+        <a class="chip" href="#ppi">PPI (7)</a>
+        <a class="chip" href="#inf">Infrastruktur (30)</a>
+        <a class="chip" href="#son">Sonstiges (8)</a>
+      </div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,.09)">
+      <div style="max-width: 1320px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 24px">
+      <div><div style="font-size: 32px; font-weight: 300">22</div><div style="font-size: 13px; color: #8696AB; margin-top: 4px">Machbarkeit</div></div>
+      <div><div style="font-size: 32px; font-weight: 300">9</div><div style="font-size: 13px; color: #8696AB; margin-top: 4px">Planung</div></div>
+      <div><div style="font-size: 32px; font-weight: 300">10</div><div style="font-size: 13px; color: #8696AB; margin-top: 4px">Umsetzung</div></div>
+      <div><div style="font-size: 32px; font-weight: 300">8</div><div style="font-size: 13px; color: #8696AB; margin-top: 4px">Wirksamkeit</div></div>
+      <div><div style="font-size: 32px; font-weight: 300">6</div><div style="font-size: 13px; color: #8696AB; margin-top: 4px">Abgeschlossen</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pvd" style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #0B1626; padding-bottom: 16px">
       <div>
-        <div class="eb" style="color: #8696AB">41 Projekte · 6 SEUs</div>
-        <h1 style="margin: 14px 0 0; font-size: 52px; font-weight: 300; letter-spacing: -.02em; line-height: 1.08">Projekte und ihr Beitrag<br><span style="color: #8696AB">zu den 3 GWh</span></h1>
+        <div class="eb" style="color: #5A6B80">SEU</div>
+        <h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 300; letter-spacing: -.015em">PVD</h2>
+        <div style="font-size: 15px; color: #5A6B80; margin-top: 4px">Produktion PVD: Waschanlagen und Fertigung</div>
       </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px">
-        <a class="chip" href="#" style="background: #fff; color: #050D19; border-color: #fff">Alle</a>
-        <a class="chip" href="#">Druckluft</a>
-        <a class="chip" href="#">Lüftung</a>
-        <a class="chip" href="#">Wärme</a>
-        <a class="chip" href="#">Prüfstände</a>
-        <a class="chip" href="#" style="border-color: rgba(242,182,109,.6); color: #F2B66D">Update fällig (5)</a>
+      <div style="display: flex; gap: 32px; font-size: 13px; color: #5A6B80">
+        <div><div style="font-size: 24px; color: #0B1626">6</div>offene Projekte</div>
+        <div><div style="font-size: 24px; color: #0B1626">50 MWh</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #0B1626">10.022 €</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #B3261E">2</div>überfällig</div>
       </div>
     </div>
-    <div style="border-top: 1px solid rgba(255,255,255,.08)">
-      <div style="max-width: 1320px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr))">
-        <div style="padding: 20px 0"><div style="font-size: 24px; font-weight: 300">9</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">Machbarkeit</div></div>
-        <div style="padding: 20px 0"><div style="font-size: 24px; font-weight: 300">8</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">Planung</div></div>
-        <div style="padding: 20px 0"><div style="font-size: 24px; font-weight: 300">12</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">Umsetzung</div></div>
-        <div style="padding: 20px 0"><div style="font-size: 24px; font-weight: 300">5</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">Wirksamkeit</div></div>
-        <div style="padding: 20px 0"><div style="font-size: 24px; font-weight: 300">7</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">Abgeschlossen</div></div>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Projekt</th><th>Phase</th><th>Status</th><th>Fällig</th><th class="n">Potenzial</th><th class="n">€ / Jahr</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Isolierung Waschmaschinen</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">MTM160 Finish · Strom · Bedarf und Nutzen, und Kosten ermitteln</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">30.12.2025</td>
+        <td class="n">26 MWh</td>
+        <td class="n">5.100 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Waschtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 1 · Strom · Waschtemperatur von 70 auf 50 °C reduzieren</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.12.2024</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Waschtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 4 · Strom · Waschtemperatur von 70 auf 50 °C reduzieren</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">01.09.2026</td>
+        <td class="n">25 MWh</td>
+        <td class="n">4.922 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Piller</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 1 · Strom · Durch kauf eines FCU kann die Drehzahl bedarfsgerecht gesteuert werden</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Piller</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 2 · Strom · Durch kauf eines FCU kann die Drehzahl bedarfsgerecht gesteuert werden</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Piller</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 3 · Strom · Durch kauf eines FCU kann die Drehzahl bedarfsgerecht gesteuert werden</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section id="pvo" style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #0B1626; padding-bottom: 16px">
+      <div>
+        <div class="eb" style="color: #5A6B80">SEU</div>
+        <h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 300; letter-spacing: -.015em">PVO</h2>
+        <div style="font-size: 15px; color: #5A6B80; margin-top: 4px">Produktion PVO: Montage, Finish und Prüfen</div>
       </div>
+      <div style="display: flex; gap: 32px; font-size: 13px; color: #5A6B80">
+        <div><div style="font-size: 24px; color: #0B1626">6</div>offene Projekte</div>
+        <div><div style="font-size: 24px; color: #0B1626">407 MWh</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #0B1626">77.381 €</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #B3261E">1</div>überfällig</div>
+      </div>
+    </div>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Projekt</th><th>Phase</th><th>Status</th><th>Fällig</th><th class="n">Potenzial</th><th class="n">€ / Jahr</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Neuinvest Finish 3 Gen2</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Finish 3 · Strom · Energetische Effizienzsteigerung mittels neuer Anlage</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.12.2025</td>
+        <td class="n">204 MWh</td>
+        <td class="n">36.670 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Neuinvest LCV Montagelinie</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Montage · Strom · Neuinvestition in effiziente Montagelinie</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">145 MWh</td>
+        <td class="n">29.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Waschtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 2 · Strom · Waschtemperatur von 70 auf 50 °C reduzieren</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">01.12.2026</td>
+        <td class="n">32 MWh</td>
+        <td class="n">6.365 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/parts-washer.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Waschtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Piller 3 · Strom · Waschtemperatur von 70 auf 50 °C reduzieren</div><div style="margin-top: 4px"><a href="waschtemperatur.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">01.03.2027</td>
+        <td class="n">27 MWh</td>
+        <td class="n">5.346 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Effizentere Motoren Prüfzyklus LCV</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P56 · Strom · Wird im Projekt betrachtet</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Effizienter Prüfen LCV</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P56 · Strom · Projekt</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section id="ppi" style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #0B1626; padding-bottom: 16px">
+      <div>
+        <div class="eb" style="color: #5A6B80">SEU</div>
+        <h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 300; letter-spacing: -.015em">PPI</h2>
+        <div style="font-size: 15px; color: #5A6B80; margin-top: 4px">Prüffeld PPI: Prüfstände und Pumpen</div>
+      </div>
+      <div style="display: flex; gap: 32px; font-size: 13px; color: #5A6B80">
+        <div><div style="font-size: 24px; color: #0B1626">7</div>offene Projekte</div>
+        <div><div style="font-size: 24px; color: #0B1626">173 MWh</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #0B1626">63.444 €</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #B3261E">6</div>überfällig</div>
+      </div>
+    </div>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Projekt</th><th>Phase</th><th>Status</th><th>Fällig</th><th class="n">Potenzial</th><th class="n">€ / Jahr</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Standby Prüfstände</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P24 · Strom · Automatische Abschaltung</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.04.2024</td>
+        <td class="n">40 MWh</td>
+        <td class="n">7.600 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Standby Prüfstände</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P42 · Strom · Automatische Abschaltung</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.04.2024</td>
+        <td class="n">40 MWh</td>
+        <td class="n">7.600 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/hydraulics-gauge.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Standby Prüfstände</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P50 · Strom · Automatische Abschaltung</div><div style="margin-top: 4px"><a href="standby-p50.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.03.2026</td>
+        <td class="n">40 MWh</td>
+        <td class="n">38.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Standby Prüfstände</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P55 · Strom · Automatische Abschaltung</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.12.2024</td>
+        <td class="n">25 MWh</td>
+        <td class="n">4.750 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Waschtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Pero · Strom · Waschtemperatur von 70 auf 50 °C reduzieren</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.06.2026</td>
+        <td class="n">18 MWh</td>
+        <td class="n">3.594 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Downsizing Pumpe P50</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P50 · Strom · Downsizing der Pumpe auf max notwendig</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.06.2024</td>
+        <td class="n">10 MWh</td>
+        <td class="n">1.900 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Absaugung H6000</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">H11 · Klima · Angebot einholen und Umsetzen, mit HS ingeneure klären</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section id="inf" style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #0B1626; padding-bottom: 16px">
+      <div>
+        <div class="eb" style="color: #5A6B80">SEU</div>
+        <h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 300; letter-spacing: -.015em">Infrastruktur</h2>
+        <div style="font-size: 15px; color: #5A6B80; margin-top: 4px">Gas, Lüftung, Druckluft, Wärme, Licht und Gebäude</div>
+      </div>
+      <div style="display: flex; gap: 32px; font-size: 13px; color: #5A6B80">
+        <div><div style="font-size: 24px; color: #0B1626">30</div>offene Projekte</div>
+        <div><div style="font-size: 24px; color: #0B1626">4.641 MWh</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #0B1626">130.607 €</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #B3261E">10</div>überfällig</div>
+      </div>
+    </div>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Projekt</th><th>Phase</th><th>Status</th><th>Fällig</th><th class="n">Potenzial</th><th class="n">€ / Jahr</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/ventilation.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Winterlüftung</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Luftmengen im Heizbetrieb reduzieren und Einsparung mit Luftmeister-Daten und Heizgradtagen nachweisen.</div><div style="margin-top: 4px"><a href="winterlueftung.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">11.01.2026</td>
+        <td class="n">203 MWh</td>
+        <td class="n">16.248 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">BHKW-Vorlauftemperatur optimieren</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Verdunstungs-anlage · Gas · Vorlauftemperatur schrittweise reduzieren, Raumtemperaturen dokumentieren und Gasverbrauch anhand der Heizgradtage vergleichen.</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">11.01.2026</td>
+        <td class="n">75 MWh</td>
+        <td class="n">6.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">FU Versuch TR-3164</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P6 · Strom · Laufzeit und Einstellungen des Dauerversuchs optimieren und Einsparung anhand der Betriebsdaten verifizieren.</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">27.04.2026</td>
+        <td class="n">48 MWh</td>
+        <td class="n">9.660 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/hall-lighting.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Lichtsteuerung inaktiv</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Lichtsteuerung in Halle 1, 10, 12 und 13 realisieren</div><div style="margin-top: 4px"><a href="lichtsteuerung.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">28.02.2026</td>
+        <td class="n">40 MWh</td>
+        <td class="n">7.905 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Lüftung Betriebsruhe</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Abschaltung beziehungsweise starke Absenkung während Betriebsruhe und Feiertagen programmieren.</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">11.01.2026</td>
+        <td class="n">20 MWh</td>
+        <td class="n">4.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Messplan</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Definition Messzählerstruktur inkl. Beschaffung und Einbau der Messzähler</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.12.2025</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Abwärme Ermittlung</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Integration der Wärmemengenzähler</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">30.07.2025</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Raumtemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Schnelllauftore zwischen Halle 12 und 13 einbauen eventuell nur halb offen für Fußgänger</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">12.12.2024</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Prozesskühlung BAZ</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Zentrale Prozesskühlung mit höherer Effizienz und Abwärmerückgewinnung</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">28.02.2026</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Einschaltpunkt BHKW Vorlauftemperatur</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Vorluaf temp reduzeriung</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">06.06.2026</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/compressor.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Druckluft Grundlastreduzierung</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Reduzierung der Grundlast um 50% durch Abschaltung</div><div style="margin-top: 4px"><a href="druckluft.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #8A5A00; background: #FFF3D6; white-space: nowrap">Bald fällig</span></td>
+        <td style="white-space: nowrap">20.12.2026</td>
+        <td class="n">170 MWh</td>
+        <td class="n">34.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierter Winterbetrieb Lüftungsgerät</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Lüftungsgerät · Gas · Luftmenge im Winter reduzieren, um zusätzlich Heizenergie einzusparen</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">68 MWh</td>
+        <td class="n">5.416 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Lüftungsoptimierung FU</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Luftleistung bedarfsgerecht reduzieren und Einstellungen als Standardbetrieb festlegen.</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">55 MWh</td>
+        <td class="n">11.040 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Anpassung Zeitprogramm Lüftungsgerät</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Lüftungsgerät · Strom · Zeitprogramm anpassen: reduzierter Nachtbetrieb von ca. 22:30 bis 05:30 Uhr sowie reduzierter Betrieb an Feiertagen und während der Betriebs</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">28 MWh</td>
+        <td class="n">5.520 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reporting</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Erstellung eines automatischen Reportings</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">7m Tor</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Möglichkeiten mit Luftvorhang prüfen</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">H21 Tor Isolation</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Isolierung des Tors</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">P9 FCU</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P9 · Strom · Bedarfsgesteuerter Volumenstrom der Pumpe</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">P1 FCU</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P6 · Strom · Bedarfsgesteuerter Volumenstrom der Pumpe</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">FCU P2</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P2 · Strom · Bedarfsgesteuerter Volumenstrom der Pumpe</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">P5 Downsizing Pumpe</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">P5 · Strom · Downsizing der Pumpe von 15 l/min auf 9,5 l/min</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Messplan</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Zähler entsprechen verteilen um getrennt auszuwerten; LVS Zelle und SW13 und 14</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">04.03.2026</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Gas Verbrauch</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Abnormal hoher Verbrauch im November</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Abwärme</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Projektanbahnung starten</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">01.06.2030</td>
+        <td class="n">3.600 MWh</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><img src="assets/img/heat-exchanger.jpg" alt="" style="width: 72px; height: 48px; object-fit: cover; flex: none; border-radius: 2px"><div><div style="font-size: 15px; font-weight: 500">Wärmerückgewinnung Kompressor</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Nutzung Kompressor Abwärme zur Anhebung der Trockner-Temperatur Machbarkeit. Abwärmepotential ermitteln mit möglicher Nutzung</div><div style="margin-top: 4px"><a href="waermerueckgewinnung.html" style="font-size: 13px; color: #2B5597; white-space: nowrap">Projektseite →</a></div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">18.02.2026</td>
+        <td class="n">328 MWh</td>
+        <td class="n">29.476 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">LED</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Umrüsten auf LED</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">5 MWh</td>
+        <td class="n">1.032 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">LED</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Strom · Umrüsten auf LED</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">2 MWh</td>
+        <td class="n">310 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">PV Anlagenreinigung</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">PV · Strom · Begeung</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">25.04.2025</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Abwärme</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Machbarkeitsstudie durchführen zur Ermittlung des möglichen Potentials</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">01.06.2030</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Laderampen</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gas · Möglichkeiten zur langfristigen Lösung suchen</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section id="son" style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 2px solid #0B1626; padding-bottom: 16px">
+      <div>
+        <div class="eb" style="color: #5A6B80">SEU</div>
+        <h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 300; letter-spacing: -.015em">Sonstiges</h2>
+        <div style="font-size: 15px; color: #5A6B80; margin-top: 4px">Abfall, Recht, Messung, Logistik und alles ohne SEU</div>
+      </div>
+      <div style="display: flex; gap: 32px; font-size: 13px; color: #5A6B80">
+        <div><div style="font-size: 24px; color: #0B1626">8</div>offene Projekte</div>
+        <div><div style="font-size: 24px; color: #0B1626">0 MWh</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #0B1626">55.000 €</div>Potenzial pro Jahr</div>
+        <div><div style="font-size: 24px; color: #B3261E">4</div>überfällig</div>
+      </div>
+    </div>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Projekt</th><th>Phase</th><th>Status</th><th>Fällig</th><th class="n">Potenzial</th><th class="n">€ / Jahr</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reduzierung Tranportwege KLT waschen</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">KLT Waschanlage · CO2 · Einsparung CO2 durch Wegfall Transportwege</div></div></div></td>
+        <td>Abgeschlossen</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">30.12.2023</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">42 BinschV Gohl Rückkühler</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Gesetz · Umbauen oder Wartung beauftragen</div></div></div></td>
+        <td>Wirksamkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">14.05.2025</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Entsorgungsmengen Emulsion</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Verdunstungs-anlage · Abfall · Reduzierung der gefährlichen Abfälle durch eine Verdunstungsanlage</div></div></div></td>
+        <td>Umsetzung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">01.12.2025</td>
+        <td class="n">–</td>
+        <td class="n">55.000 €</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Elektroschrott</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Infrastruktur · Abfall · Den Elektroschrott nochmal trennen</div></div></div></td>
+        <td>Planung</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #B3261E; background: #FCEBEA; white-space: nowrap">Überfällig</span></td>
+        <td style="white-space: nowrap">06.06.2026</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Föhn statt Papier in Toiletten</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">Gebäude · Abfall · Installation von Föhns</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #1F7A45; background: #E6F4EC; white-space: nowrap">In Arbeit</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Reporting</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">– · – · Einheitliche KPI Standortübergreifend mit Überprüfung R²</div></div></div></td>
+        <td>Machbarkeit</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Ersatz zu Gohl</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">– · – · Rep Teuer 27T€. Neu 67T€</div></div></div></td>
+        <td>–</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #3B4B60; background: #EEF1F5; white-space: nowrap">Offen, nicht gestartet</span></td>
+        <td style="white-space: nowrap">–</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      <tr>
+        <td><div style="display: flex; gap: 14px; align-items: center"><div><div style="font-size: 15px; font-weight: 500">Abluft</div><div style="font-size: 13px; color: #5A6B80; margin-top: 2px">KLT Waschanlage · Klima · Möglichkeiten Prüfen</div></div></div></td>
+        <td>–</td>
+        <td><span style="display: inline-block; padding: 3px 8px; border-radius: 2px; font-size: 12px; font-weight: 500; color: #6D7D93; background: #EEF1F5; white-space: nowrap">Zurückgestellt</span></td>
+        <td style="white-space: nowrap">30.04.2025</td>
+        <td class="n">–</td>
+        <td class="n">–</td>
+      </tr>
+      </tbody>
+    </table>
     </div>
   </section>
 
-  <section style="max-width: 1320px; margin: 0 auto; padding: 56px 40px 96px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px">
-
-    <a class="pc" href="druckluft.html">
-      <img src="assets/img/compressor.jpg" alt="Kompressorstation">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Druckluft · Strom</span><span style="color: #1B7F45">Im Plan</span></div>
-        <div style="font-size: 21px; font-weight: 500">Druckluft-Grundlast halbieren</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Kompressoren nachts und am Wochenende über die Zentralsteuerung abschalten.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">170 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">38.080 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #4AB4F2"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Umsetzung</span><span>fällig 20.12.2026</span></div>
-      </div>
-    </a>
-
-    <a class="pc" href="winterlueftung.html">
-      <img src="assets/img/ventilation.jpg" alt="Lüftungsgerät">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Lüftung &amp; Klima · Gas</span><span style="color: #A2600F">Update fällig</span></div>
-        <div style="font-size: 21px; font-weight: 500">Winterlüftung</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Weniger Außenluft im Heizbetrieb erwärmen, geregelt über CO₂-Sensoren.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">203 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">15.030 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #4AB4F2"></span><span style="height: 3px; background: #E3E8EF"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Wirksamkeit</span><span>fällig 12.12.2026</span></div>
-      </div>
-    </a>
-
-    <a class="pc" href="waermerueckgewinnung.html">
-      <img src="assets/img/heat-exchanger.jpg" alt="Plattenwärmetauscher">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Wärme &amp; BHKW · Gas</span><span style="color: #A2600F">Update fällig</span></div>
-        <div style="font-size: 21px; font-weight: 500">Wärmerückgewinnung Kompressor</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Abwärme der Kompressoren über einen Wärmetauscher für den Trockner der KLT-Waschanlage nutzen.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">328 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">24.240 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #4AB4F2"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Planung</span><span>fällig 15.03.2027</span></div>
-      </div>
-    </a>
-
-    <a class="pc" href="standby-p50.html">
-      <img src="assets/img/hydraulics-gauge.jpg" alt="Manometer">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Prüfstände &amp; Antriebe · Strom</span><span style="color: #B3261E">Überfällig</span></div>
-        <div style="font-size: 21px; font-weight: 500">Standby Prüfstand P50</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Hydraulik nach 20 Minuten Leerlauf automatisch drucklos schalten.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">40 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">8.960 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #4AB4F2"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Umsetzung</span><span style="color: #B3261E">fällig seit 03.12.2026</span></div>
-      </div>
-    </a>
-
-    <a class="pc" href="lichtsteuerung.html">
-      <img src="assets/img/hall-lighting.jpg" alt="LED-Hallenleuchte">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Beleuchtung · Strom</span><span style="color: #1B7F45">Abgeschlossen</span></div>
-        <div style="font-size: 21px; font-weight: 500">Lichtsteuerung Hallen 1/10/12/13</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Präsenz- und tageslichtabhängige Steuerung in vier Hallen und auf dem Parkplatz.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">40 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">8.850 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #1F9D55"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Abgeschlossen</span><span>31 MWh bereits gemessen</span></div>
-      </div>
-    </a>
-
-    <a class="pc" href="waschtemperatur.html">
-      <img src="assets/img/parts-washer.jpg" alt="Zeigerthermometer bei 50 Grad">
-      <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Waschanlagen · Strom</span><span style="color: #1B7F45">Im Plan</span></div>
-        <div style="font-size: 21px; font-weight: 500">Waschtemperatur Piller 3</div>
-        <div style="font-size: 14px; line-height: 1.55; color: #3B4B60">Von 70 auf 50 °C, die Sauberkeit wird per Restschmutzanalyse geprüft.</div>
-        <div style="display: flex; gap: 28px; margin-top: auto; padding-top: 12px; border-top: 1px solid #E3E8EF">
-          <div><div style="font-size: 22px; font-weight: 400">27 MWh</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-          <div><div style="font-size: 22px; font-weight: 400">5.990 €</div><div style="font-size: 12px; color: #6D7D93">pro Jahr</div></div>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px"><span style="height: 3px; background: #1F9D55"></span><span style="height: 3px; background: #4AB4F2"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span><span style="height: 3px; background: #E3E8EF"></span></div>
-        <div style="display: flex; justify-content: space-between; font-size: 12px; color: #6D7D93"><span>Planung</span><span>fällig 01.03.2027</span></div>
-      </div>
-    </a>
-  </section>
+  <p style="max-width: 1320px; margin: 48px auto 0; padding: 0 40px; box-sizing: border-box; font-size: 13px; color: #6D7D93">Quelle: Aktionsplan Energie und Umwelt. Status „überfällig“ und „bald fällig“ bezogen auf den 13.12.2026.</p>
 </div>
 </body>
 </html>
