@@ -16,8 +16,14 @@ a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
 .tk{container-type:inline-size}
 @container (max-width: 540px){.ann{gap:6px!important}.ann>span:first-child{width:14px!important}.ann>span:last-child>span:first-child{font-size:16px!important}.ann>span:last-child>span:last-child{font-size:10px!important}}
 .fade{-webkit-mask-image:radial-gradient(ellipse 62% 60% at 50% 52%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 62% 60% at 50% 52%,#000 62%,transparent 100%)}
-.tl{position:absolute;transform:translate(-50%,calc(-100% - 14px));text-align:center;white-space:nowrap}
-@media (max-width:640px){.tl div:first-child{font-size:12px!important}.tl div:last-child{font-size:10px!important}}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:48px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1)}
+.sc{background:#050D19;padding:32px 28px}
+.sl{margin-top:20px}
+.sl.two{column-count:2;column-gap:32px}
+.si{display:flex;flex-direction:column;gap:6px;padding:12px 0;border-top:1px solid rgba(255,255,255,.08);break-inside:avoid}
+.si:hover span:first-child{color:#BFD3EA}
+@media (max-width:960px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.sg{grid-template-columns:1fr}.sc{grid-column:auto!important}.sl.two{column-count:1}}
 </style>
 </head>
 <body>
@@ -95,49 +101,94 @@ a{color:#fff;text-decoration:none}a:hover{color:#BFD3EA}
           <div class="eb" style="color: #8696AB">Wesentliche Energieeinsätze</div>
           <h2 style="margin: 14px 0 0; font-size: 44px; font-weight: 300; letter-spacing: -.015em">Vier SEUs und Sonstiges.</h2>
         </div>
-        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.65; color: #AEBBCC">PVD, PVO, PPI und Infrastruktur, dazu alles ohne SEU. Die Höhe jeder Säule zeigt die Zahl der aktiven Projekte, die grüne Füllung den mittleren Fortschritt über die fünf Phasen.</p>
+        <p style="margin: 0; max-width: 440px; font-size: 15px; line-height: 1.65; color: #AEBBCC">Wo jedes SEU gerade steht und woran gearbeitet wird. Die kleine Leiste zeigt, wie weit ein Projekt auf dem Weg von der Machbarkeit bis zum Abschluss ist.</p>
       </div>
-      <div style="position: relative; margin-top: 40px; padding-top: 40px">
-        <div class="tk2" style="position: relative; width: 100%; aspect-ratio: 1600 / 860">
-          <img class="fade" src="assets/img/seu-columns.jpg" alt="Gerenderte Glassäulen für PVD, PVO, PPI, Infrastruktur und Sonstiges mit grüner Füllung" style="width: 100%; height: 100%; display: block">
-          <div class="tl" style="left: 16.64%; top: 47.23%"><div style="font-size: 15px; font-weight: 500">PVD</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">2 Projekte · 25 %</div></div>
-          <div class="tl" style="left: 32.58%; top: 52.47%"><div style="font-size: 15px; font-weight: 500">PVO</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">1 Projekte · 50 %</div></div>
-          <div class="tl" style="left: 48.95%; top: 45.33%"><div style="font-size: 15px; font-weight: 500">PPI</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">3 Projekte · 33 %</div></div>
-          <div class="tl" style="left: 66.77%; top: 10.63%"><div style="font-size: 15px; font-weight: 500">Infrastruktur</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">11 Projekte · 50 %</div></div>
-          <div class="tl" style="left: 83.94%; top: 47.67%"><div style="font-size: 15px; font-weight: 500">Sonstiges</div><div style="font-size: 12px; color: #8696AB; margin-top: 2px">3 Projekte · 25 %</div></div>
+      <div class="sg">
+        <div class="sc">
+          <a href="projekte.html#pvd" style="display: block">
+            <div class="eb" style="color: #8696AB">SEU</div>
+            <div style="font-size: 30px; font-weight: 300; margin-top: 8px">PVD</div>
+            <div style="font-size: 14px; color: #8696AB; margin-top: 4px">Waschanlagen und Fertigung</div>
+          </a>
+          <div style="margin-top: 22px; padding: 14px 16px; background: rgba(95,208,143,.08); border-left: 2px solid #5FD08F">
+            <div style="font-size: 15px; color: #8EE3B0">In Planung</div>
+            <div style="font-size: 13px; color: #AEBBCC; margin-top: 2px; line-height: 1.5">Angebote, Konzepte und Abstimmungen laufen.</div>
+          </div>
+          <div class="sl">
+            <a class="si" href="projekt-wasserwechsel-piller1.html"><span style="font-size: 15px">Reduzierung Wasserwechsel</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-isolierung-waschmaschinen.html"><span style="font-size: 15px">Isolierung Waschmaschinen</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Machbarkeit</span></a>
+          </div>
         </div>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); border-top: 1px solid rgba(255,255,255,.1); margin-top: 8px">
-          <a href="projekte.html#pvd" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">01</span>
-            <span style="font-size: 16px">PVD</span>
-            <span style="font-size: 13px; color: #8696AB">Waschanlagen und Fertigung</span>
-            <span style="font-size: 13px; color: #fff">2 Projekte · 26 MWh/a →</span>
+        <div class="sc">
+          <a href="projekte.html#pvo" style="display: block">
+            <div class="eb" style="color: #8696AB">SEU</div>
+            <div style="font-size: 30px; font-weight: 300; margin-top: 8px">PVO</div>
+            <div style="font-size: 14px; color: #8696AB; margin-top: 4px">Finish-Zellen und Montage</div>
           </a>
-          <a href="projekte.html#pvo" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">02</span>
-            <span style="font-size: 16px">PVO</span>
-            <span style="font-size: 13px; color: #8696AB">Finish-Zellen und Montage</span>
-            <span style="font-size: 13px; color: #fff">1 Projekte · 204 MWh/a →</span>
+          <div style="margin-top: 22px; padding: 14px 16px; background: rgba(95,208,143,.08); border-left: 2px solid #5FD08F">
+            <div style="font-size: 15px; color: #8EE3B0">In Umsetzung</div>
+            <div style="font-size: 13px; color: #AEBBCC; margin-top: 2px; line-height: 1.5">Die meisten Maßnahmen werden gerade gebaut oder eingestellt.</div>
+          </div>
+          <div class="sl">
+            <a class="si" href="projekt-finish3-gen2.html"><span style="font-size: 15px">Neuinvest Finish 3 Gen2</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+          </div>
+        </div>
+        <div class="sc">
+          <a href="projekte.html#ppi" style="display: block">
+            <div class="eb" style="color: #8696AB">SEU</div>
+            <div style="font-size: 30px; font-weight: 300; margin-top: 8px">PPI</div>
+            <div style="font-size: 14px; color: #8696AB; margin-top: 4px">Prüfstände, Pumpen und Teilewäsche</div>
           </a>
-          <a href="projekte.html#ppi" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">03</span>
-            <span style="font-size: 16px">PPI</span>
-            <span style="font-size: 13px; color: #8696AB">Prüfstände, Pumpen und Teilewäsche</span>
-            <span style="font-size: 13px; color: #fff">3 Projekte · 68 MWh/a →</span>
+          <div style="margin-top: 22px; padding: 14px 16px; background: rgba(95,208,143,.08); border-left: 2px solid #5FD08F">
+            <div style="font-size: 15px; color: #8EE3B0">In Planung</div>
+            <div style="font-size: 13px; color: #AEBBCC; margin-top: 2px; line-height: 1.5">Angebote, Konzepte und Abstimmungen laufen.</div>
+          </div>
+          <div class="sl">
+            <a class="si" href="projekt-waschtemperatur-pero.html"><span style="font-size: 15px">Reduzierung Waschtemperatur</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-standby-p50.html"><span style="font-size: 15px">Standby Prüfstände</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Planung</span></a>
+            <a class="si" href="projekt-pumpe-p50.html"><span style="font-size: 15px">Downsizing Pumpe P50</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Planung</span></a>
+          </div>
+        </div>
+        <div class="sc" style="grid-column: span 2">
+          <a href="projekte.html#inf" style="display: block">
+            <div class="eb" style="color: #8696AB">SEU</div>
+            <div style="font-size: 30px; font-weight: 300; margin-top: 8px">Infrastruktur</div>
+            <div style="font-size: 14px; color: #8696AB; margin-top: 4px">Gas, Lüftung, Druckluft, Wärme, Licht und Messung</div>
           </a>
-          <a href="projekte.html#inf" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">04</span>
-            <span style="font-size: 16px">Infrastruktur</span>
-            <span style="font-size: 13px; color: #8696AB">Gas, Lüftung, Druckluft, Wärme, Licht und Messung</span>
-            <span style="font-size: 13px; color: #fff">11 Projekte · 563 MWh/a →</span>
+          <div style="margin-top: 22px; padding: 14px 16px; background: rgba(95,208,143,.08); border-left: 2px solid #5FD08F">
+            <div style="font-size: 15px; color: #8EE3B0">In Umsetzung</div>
+            <div style="font-size: 13px; color: #AEBBCC; margin-top: 2px; line-height: 1.5">Die meisten Maßnahmen werden gerade gebaut oder eingestellt.</div>
+          </div>
+          <div class="sl two">
+            <a class="si" href="projekt-winterlueftung.html"><span style="font-size: 15px">Winterlüftung</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Nachweis</span></a>
+            <a class="si" href="projekt-lueftung-fu.html"><span style="font-size: 15px">Lüftungsoptimierung FU</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Nachweis</span></a>
+            <a class="si" href="projekt-lueftung-betriebsruhe.html"><span style="font-size: 15px">Lüftung Betriebsruhe</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Nachweis</span></a>
+            <a class="si" href="projekt-messplan.html"><span style="font-size: 15px">Messplan</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Nachweis</span></a>
+            <a class="si" href="projekt-rueckkuehler-42-bimschv.html"><span style="font-size: 15px">42 BinschV Gohl Rückkühler</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Nachweis</span></a>
+            <a class="si" href="projekt-bhkw-vorlauftemperatur.html"><span style="font-size: 15px">BHKW-Vorlauftemperatur optimieren</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-abwaerme-ermittlung.html"><span style="font-size: 15px">Abwärme Ermittlung</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-reporting.html"><span style="font-size: 15px">Reporting</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-druckluft-grundlast.html"><span style="font-size: 15px">Druckluft Grundlastreduzierung</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Planung</span></a>
+            <a class="si" href="projekt-lichtsteuerung.html"><span style="font-size: 15px">Lichtsteuerung inaktiv</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Machbarkeit</span></a>
+            <a class="si" href="projekt-prozesskuehlung-baz.html"><span style="font-size: 15px">Prozesskühlung BAZ</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Machbarkeit</span></a>
+          </div>
+        </div>
+        <div class="sc">
+          <a href="projekte.html#son" style="display: block">
+            <div class="eb" style="color: #8696AB">Ohne SEU</div>
+            <div style="font-size: 30px; font-weight: 300; margin-top: 8px">Sonstiges</div>
+            <div style="font-size: 14px; color: #8696AB; margin-top: 4px">Abfall und alles ohne SEU</div>
           </a>
-          <a href="projekte.html#son" style="display: flex; flex-direction: column; gap: 6px; padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.1)">
-            <span style="font-size: 12px; color: #6D7D93">05</span>
-            <span style="font-size: 16px">Sonstiges</span>
-            <span style="font-size: 13px; color: #8696AB">Abfall und alles ohne SEU</span>
-            <span style="font-size: 13px; color: #fff">3 Projekte · 0 MWh/a →</span>
-          </a>
+          <div style="margin-top: 22px; padding: 14px 16px; background: rgba(95,208,143,.08); border-left: 2px solid #5FD08F">
+            <div style="font-size: 15px; color: #8EE3B0">In Planung</div>
+            <div style="font-size: 13px; color: #AEBBCC; margin-top: 2px; line-height: 1.5">Angebote, Konzepte und Abstimmungen laufen.</div>
+          </div>
+          <div class="sl">
+            <a class="si" href="projekt-emulsion.html"><span style="font-size: 15px">Entsorgungsmengen Emulsion</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Umsetzung</span></a>
+            <a class="si" href="projekt-elektroschrott.html"><span style="font-size: 15px">Elektroschrott</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #5FD08F"></span><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Planung</span></a>
+            <a class="si" href="projekt-foehn-statt-papier.html"><span style="font-size: 15px">Föhn statt Papier in Toiletten</span><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #8696AB"><span style="display: flex; gap: 3px"><span style="width: 14px; height: 3px; background: #fff"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span><span style="width: 14px; height: 3px; background: rgba(255,255,255,.16)"></span></span>Machbarkeit</span></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
