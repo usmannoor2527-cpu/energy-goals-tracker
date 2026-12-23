@@ -3,118 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lüftung Betriebsruhe · Projekt</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#050D19}
-a{color:inherit;text-decoration:none}
-html{scroll-behavior:smooth}
-.nl{color:#AEBBCC;font-size:14px;padding:10px 2px}
-.nl:hover{color:#fff}
-.eb{font-size:12px;letter-spacing:.16em;text-transform:uppercase}
-.pm{display:none}
-@media (max-width:640px){.pl{display:none}.pm{display:block}}
-.fade{-webkit-mask-image:radial-gradient(ellipse 66% 64% at 50% 50%,#000 64%,transparent 100%);mask-image:radial-gradient(ellipse 66% 64% at 50% 50%,#000 64%,transparent 100%)}
-
-</style>
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101211">
+<title>Lüftung Betriebsruhe · Energieziele Klettgau</title>
+<link rel="stylesheet" href="assets/werk.css">
+<script defer src="assets/werk.js"></script>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #fff; background: #050D19; overflow: hidden">
-  <section style="background: #050D19">
-    <nav style="max-width: 1320px; margin: 0 auto; padding: 26px 40px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; border-bottom: 1px solid rgba(255,255,255,.09)">
-      <span style="margin-right: auto; width: 140px; height: 32px"></span>
-      <a class="nl" href="index.html">Ziel</a>
-      <a class="nl" href="projekte.html" style="color: #fff">Projekte</a>
-      <a class="nl" href="index.html#seu">SEUs</a>
-      <a class="nl" href="projekte.html#archiv">Archiv</a>
-    </nav>
-    <div style="max-width: 1320px; margin: 0 auto; padding: 32px 40px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 32px">
-      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-        <a href="projekte.html#inf" style="font-size: 13px; color: #8696AB">← Projekte / Infrastruktur</a>
-        <div class="eb" style="color: #8696AB">Infrastruktur · Strom</div>
-        <h1 style="margin: 0; font-size: clamp(36px, 5vw, 54px); line-height: 1.08; font-weight: 300; letter-spacing: -.02em">Lüftung Betriebsruhe</h1>
-        <p style="margin: 0; font-size: 17px; line-height: 1.65; color: #AEBBCC; max-width: 480px">An Feiertagen, Betriebsruhe- und Stillstandstagen sollen die Lüftungsanlagen abgeschaltet oder deutlich abgesenkt werden. Dadurch kann unnötiger Stromverbrauch außerhalb der Produktionszeiten vermieden werden. Frostschutz, Feuchtigkeit, Luftqualität und Sicherheitsanforderungen müssen dabei berücksichtigt werden. Die entsprechenden Abschaltzeiten sollen dauerhaft in der Steuerung hinterlegt werden.</p>
-        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; max-width: 480px; border-top: 1px solid rgba(255,255,255,.1)">
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Phase</div><div style="font-size: 19px; margin-top: 4px; color: #fff">Wirksamkeit (4/5)</div></div>
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Status</div><div style="font-size: 19px; margin-top: 4px; color: #F2B66D">Überfällig</div></div>
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Nächste Vorlage</div><div style="font-size: 19px; margin-top: 4px; color: #fff">12.12.2026</div></div>
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Soll aktiv</div><div style="font-size: 19px; margin-top: 4px; color: #fff">11.01.2026</div></div>
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Priorität</div><div style="font-size: 19px; margin-top: 4px; color: #fff">Hoch</div></div>
-          <div style="padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.1)"><div style="font-size: 12px; color: #8696AB">Investition</div><div style="font-size: 19px; margin-top: 4px; color: #fff">–</div></div>
+<a href="#inhalt" class="skip">Zum Inhalt</a>
+<header><div class="wrap row">
+<a class="brand" href="index.html"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M1 30 13 5H21L9 30ZM13 30 25 5H34L22 30Z" fill="currentColor" stroke="none"/></svg>Energieziele</a>
+<nav id="menu" aria-label="Hauptnavigation"><a href="index.html">Ziel</a>
+<a href="projekte.html" aria-current="page">Projekte</a>
+<a href="seus.html">SEUs</a>
+<a href="index.html#updates">Updates</a>
+<a href="projekte.html#archiv">Archiv</a></nav>
+<div class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 10C19 15 12 22 12 22S5 15 5 10A7 7 0 1 1 19 10ZM15 10A3 3 0 1 1 9 10 3 3 0 1 1 15 10Z"/></svg> Werk Klettgau<button aria-controls="menu" aria-expanded="false" aria-label="Menü" hidden></button></div>
+</div></header>
+<main id="inhalt">
+<div class="wrap detail">
+<div class="row crumbs"><a class="action" href="projekte.html#inf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3M10 5 3 12 10 19"/></svg> Projekte / Infrastruktur</a><span class="label">Projektdetails</span></div>
+<div class="project">
+<figure><div class="media a7" style="--shot:shot-10"><img src="assets/cinema/a7.webp" alt=""></div><figcaption><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11V17M12 7V7.5"/></svg>Beispielbild zur Maßnahme</figcaption><ol class="steps"><li class="done">Machbarkeit</li><li class="done">Planung</li><li class="done">Umsetzung</li><li class="done" aria-current="step">Wirksamkeit</li><li>Abgeschlossen</li></ol></figure>
+<article><div class="row stage"><span class="label">Infrastruktur · Strom</span><span class="phase"><span class="bars" aria-hidden="true"><i class="lit"></i><i class="lit"></i><i class="lit"></i><i class="lit"></i><i></i></span>Wirksamkeit</span></div>
+<h1>Lüftung in Ruhezeiten</h1><p>An Feiertagen und während der Betriebsruhe soll die Lüftung abschalten oder mit geringerer Leistung laufen.</p><dl class="nums"><div><dt>Energiepotenzial</dt><dd>20 MWh/a</dd></div><div><dt>Kostenpotenzial</dt><dd>4.000 €/a</dd></div></dl>
+<h2>Schaltzeiten festlegen</h2><p>Die Abschaltzeiten mit dem Werkskalender abgleichen und Ausnahmen für einzelne Hallen erfassen.</p></article>
+</div><div class="row switch"><a href="projekt-lueftung-fu.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3M10 5 3 12 10 19"/></svg> Lüftungsleistung</a><a href="projekt-lichtsteuerung.html">Lichtsteuerung <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></svg></a></div>
+<section class="record"><span class="label">Aktionsplan · Stand 13.12.2026</span><h2>Lüftung Betriebsruhe</h2><dl class="facts"><div><dt>Phase</dt><dd>Wirksamkeit (4/5)</dd></div><div><dt>Status</dt><dd>Überfällig</dd></div><div><dt>Nächste Vorlage</dt><dd>12.12.2026</dd></div><div><dt>Soll aktiv</dt><dd>11.01.2026</dd></div><div><dt>Priorität</dt><dd>Hoch</dd></div><div><dt>Investition</dt><dd>–</dd></div><div><dt>Potenzial · CO₂ pro Jahr</dt><dd>4,1 t</dd></div></dl>
+<div class="notes"><div><p>An Feiertagen, Betriebsruhe- und Stillstandstagen sollen die Lüftungsanlagen abgeschaltet oder deutlich abgesenkt werden. Dadurch kann unnötiger Stromverbrauch außerhalb der Produktionszeiten vermieden werden. Frostschutz, Feuchtigkeit, Luftqualität und Sicherheitsanforderungen müssen dabei berücksichtigt werden. Die entsprechenden Abschaltzeiten sollen dauerhaft in der Steuerung hinterlegt werden.</p><h3>Problem</h3><p>Lüftungsanlagen laufen teilweise auch an Feier-, Betriebsruhe- und Stillstandstagen.</p><h3>Aufgabe</h3><p>Abschaltung beziehungsweise starke Absenkung während Betriebsruhe und Feiertagen programmieren.</p></div><div class="log"><h3>Verlauf aus den Sitzungen</h3><div>
+        <div>
+          <span>22.07.2026</span>
+          <span>Abschaltkonzept wird finalisiert</span>
         </div>
       </div>
-      <div style="flex: 1.4 1 560px; min-width: 0">
-        <img src="assets/img/p-fan-night.jpg" alt="Gerenderte Darstellung: Lüftung Betriebsruhe" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 2px">
-      </div>
-    </div>
-  </section>
-
-  <section style="background: #F3F5F8; color: #0B1626">
-    <div style="max-width: 1320px; margin: 0 auto; padding: 80px 40px 0; box-sizing: border-box">
-      <div class="eb" style="color: #5A6B80">Fortschritt</div>
-      <div class="pm" style="font-size: 15px; margin-top: 10px">Phase 4 von 5: Wirksamkeit</div>
-      <div style="display: flex; gap: 6px; margin-top: 18px">
-        <div style="flex: 1 1 0; min-width: 0">
-          <div style="height: 6px; background: #1F9D55"></div>
-          <div class="pl" style="font-size: 13px; margin-top: 10px; color: #0B1626; font-weight: 400">1 · Machbarkeit</div>
-        </div>
-        <div style="flex: 1 1 0; min-width: 0">
-          <div style="height: 6px; background: #1F9D55"></div>
-          <div class="pl" style="font-size: 13px; margin-top: 10px; color: #0B1626; font-weight: 400">2 · Planung</div>
-        </div>
-        <div style="flex: 1 1 0; min-width: 0">
-          <div style="height: 6px; background: #1F9D55"></div>
-          <div class="pl" style="font-size: 13px; margin-top: 10px; color: #0B1626; font-weight: 400">3 · Umsetzung</div>
-        </div>
-        <div style="flex: 1 1 0; min-width: 0">
-          <div style="height: 6px; background: #0B1626"></div>
-          <div class="pl" style="font-size: 13px; margin-top: 10px; color: #0B1626; font-weight: 500">4 · Wirksamkeit</div>
-        </div>
-        <div style="flex: 1 1 0; min-width: 0">
-          <div style="height: 6px; background: #DCE2EA"></div>
-          <div class="pl" style="font-size: 13px; margin-top: 10px; color: #8696AB; font-weight: 400">5 · Abgeschlossen</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="max-width: 1320px; margin: 0 auto; padding: 64px 40px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
-      <div style="flex: 1 1 360px; min-width: 0; border-top: 1px solid #D5DCE5">
-        <div style="display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #D5DCE5"><span style="font-size: 13px; color: #6D7D93; width: 28px; flex: none">01</span><div><div style="font-size: 17px; font-weight: 500">Problem</div><div style="font-size: 15px; line-height: 1.6; color: #3B4B60; margin-top: 4px">Lüftungsanlagen laufen teilweise auch an Feier-, Betriebsruhe- und Stillstandstagen.</div></div></div>
-        <div style="display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #D5DCE5"><span style="font-size: 13px; color: #6D7D93; width: 28px; flex: none">02</span><div><div style="font-size: 17px; font-weight: 500">Aufgabe</div><div style="font-size: 15px; line-height: 1.6; color: #3B4B60; margin-top: 4px">Abschaltung beziehungsweise starke Absenkung während Betriebsruhe und Feiertagen programmieren.</div></div></div>
-      </div>
-      <div style="flex: 1 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; align-content: start">
-        <div style="background: #fff; border: 1px solid #DCE2EA; padding: 24px">
-          <div style="font-size: 13px; color: #5A6B80">Potenzial · Energie pro Jahr</div>
-          <div style="font-size: 34px; font-weight: 300; margin-top: 10px; color: #0B1626">20 MWh</div>
-        </div>
-        <div style="background: #fff; border: 1px solid #DCE2EA; padding: 24px">
-          <div style="font-size: 13px; color: #5A6B80">Potenzial · Kosten pro Jahr</div>
-          <div style="font-size: 34px; font-weight: 300; margin-top: 10px; color: #0B1626">4.000 €</div>
-        </div>
-        <div style="background: #fff; border: 1px solid #DCE2EA; padding: 24px">
-          <div style="font-size: 13px; color: #5A6B80">Potenzial · CO₂ pro Jahr</div>
-          <div style="font-size: 34px; font-weight: 300; margin-top: 10px; color: #0B1626">4,1 t</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 0; box-sizing: border-box">
-      <div class="eb" style="color: #5A6B80">Stand der Maßnahme</div>
-      <h2 style="margin: 12px 0 20px; font-size: 32px; font-weight: 300; letter-spacing: -.015em">Verlauf aus den Sitzungen</h2>
-      <div style="border-top: 2px solid #0B1626">
-        <div style="display: flex; gap: 24px; padding: 18px 0; border-bottom: 1px solid #D5DCE5">
-          <span style="width: 96px; flex: none; font-size: 14px; color: #0B1626; font-weight: 500; font-variant-numeric: tabular-nums">22.07.2026</span>
-          <span style="font-size: 15px; line-height: 1.6; color: #3B4B60">Abschaltkonzept wird finalisiert</span>
-        </div>
-      </div>
-    </div>
-
-    <div style="max-width: 1320px; margin: 0 auto; padding: 72px 40px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
-      <a href="projekt-lueftung-fu.html" style="flex: 1 1 280px; background: #fff; border: 1px solid #DCE2EA; padding: 20px 24px"><div style="font-size: 12px; color: #5A6B80">← Vorheriges Projekt</div><div style="font-size: 17px; margin-top: 6px">Lüftungsoptimierung FU</div></a>
-      <a href="projekt-lichtsteuerung.html" style="flex: 1 1 280px; background: #fff; border: 1px solid #DCE2EA; padding: 20px 24px; text-align: right"><div style="font-size: 12px; color: #5A6B80">Nächstes Projekt →</div><div style="font-size: 17px; margin-top: 6px">Lichtsteuerung inaktiv</div></a>
-    </div>
-  </section>
-</div>
-</body>
-</html>
+    </div></div></section></div>
+</main>
+<footer class="wrap row"><a href="index.html">Energieziele · Werk Klettgau</a><a href="#inhalt">Nach oben ↑</a></footer>
+</body></html>
